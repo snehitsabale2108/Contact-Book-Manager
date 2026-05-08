@@ -41,14 +41,14 @@ Through this project, you can learn:
 
 ---
 
-## Contributing
-
-Contributions are welcome! Feel free to fork this repository and improve the project.
+## Demonstration Video
+(https://www.linkedin.com/posts/snehit-sabale-09916b2a3_python-pythonproject-programming-ugcPost-7458523789727875072-JamP?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEksLLUBohRf2OnimU1SGsE97VY9fP3oDcc)
 
 ---
 
-## Demonstration Video
-(https://www.linkedin.com/posts/snehit-sabale-09916b2a3_python-pythonproject-programming-ugcPost-7458523789727875072-JamP?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEksLLUBohRf2OnimU1SGsE97VY9fP3oDcc)
+## Contributing
+
+Contributions are welcome! Feel free to fork this repository and improve the project.
 
 ---
 
